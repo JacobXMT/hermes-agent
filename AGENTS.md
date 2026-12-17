@@ -7,6 +7,8 @@ goes in `apps/docs/content/en/developer-guide/`.
 
 **Never give up on the right solution.**
 
+Before fork-specific work, follow [project gate](docs/project/PREREQUISITES.md).
+
 ## What Hermes Is
 
 Hermes is a personal AI agent that runs one agent core across a CLI, a TUI, an Electron desktop
